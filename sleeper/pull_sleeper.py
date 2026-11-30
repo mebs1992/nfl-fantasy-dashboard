@@ -244,6 +244,12 @@ def main():
         key = "pts_ppr" if sc.get("rec", 1) >= 1 else ("pts_half_ppr" if sc.get("rec", 1) >= 0.5 else "pts_std")
         slots = [p for p in league.get("roster_positions", []) if p not in ("BN", "IR", "TAXI")]
         now = datetime.now(timezone.utc)
+        rosters_now = json.loads((out / "rosters.json").read_text())
+        processed = max(r["settings"]["wins"] + r["settings"]["losses"] + r["settings"]["ties"] for r in rosters_now)
+        official = {r["roster_id"]: (r["settings"].get("fpts") or 0) + (r["settings"].get("fpts_decimal") or 0) / 100
+                    for r in rosters_now}
+        feed_tot = {}
+        pending = {}  # roster -> list of (week, sub) the rule would make in processed weeks
         for wk in range(1, min(current, upto) + 1):
             f = out / f"matchups_wk{wk:02d}.json"
             if not f.exists():
@@ -251,14 +257,39 @@ def main():
             ms = json.loads(f.read_text())
             if not any((m.get("points") or 0) > 0 for m in ms):
                 continue
+            if wk <= processed:
+                for m in ms:
+                    feed_tot[m["roster_id"]] = feed_tot.get(m["roster_id"], 0) + (m.get("points") or 0)
             played, proj = week_stats(season, wk, key)
             if played is None:
                 continue
+            trial = json.loads(json.dumps(ms))
             week_done = wk < current or (now.weekday() == 1 and now.hour >= 5) or now.weekday() == 2
-            n = apply_autosubs(ms, played, proj, slots, allp, max_subs, week_done)
-            if n:
+            apply_autosubs(trial, played, proj, slots, allp, max_subs, week_done)
+            if wk > processed:
+                # Sleeper hasn't processed this week yet; its feed lags the app, so apply the rule.
+                if any(m.get("autosubs") for m in trial):
+                    save(f, trial)
+                    print(f"Week {wk}: applied auto-subs {[(m['roster_id'], m['autosubs']) for m in trial if m.get('autosubs')]}")
+            else:
+                for m in trial:
+                    if m.get("autosubs"):
+                        pending.setdefault(m["roster_id"], []).append((wk, m))
+        # Processed weeks: only keep a sub when Sleeper's official points-for includes it.
+        for rid, cands in pending.items():
+            gap = round(official.get(rid, 0) - feed_tot.get(rid, 0), 2)
+            if gap <= 0.005:
+                continue
+            chosen = [c for c in cands if abs(sum(z["pts"] for z in c[1]["autosubs"]) - gap) < 0.02][:1] or \
+                     (cands if abs(sum(z["pts"] for c in cands for z in c[1]["autosubs"]) - gap) < 0.02 else [])
+            for wk, mm in chosen:
+                f = out / f"matchups_wk{wk:02d}.json"
+                ms = json.loads(f.read_text())
+                ms = [mm if m["roster_id"] == rid else m for m in ms]
                 save(f, ms)
-                print(f"Week {wk}: applied {n} auto-sub(s)")
+                print(f"Week {wk}: roster {rid} auto-sub confirmed by Sleeper's points-for (+{gap})")
+            if not chosen:
+                print(f"Roster {rid}: points-for differs from the feed by {gap} and no auto-sub explains it")
 
     # Live week: projections for players still to play (used by the Monday snapshot).
     live_wk = current if int(state.get("season", 0)) == season and state.get("season_type") == "regular" else 0
