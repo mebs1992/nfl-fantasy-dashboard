@@ -122,8 +122,8 @@ def main():
         if data:
             slim = []
             for m in data:
-                row = {k: m.get(k) for k in ("roster_id", "matchup_id", "points", "custom_points",
-                                             "starters", "starters_points", "players_points")}
+                # keep every field Sleeper sends (auto-subs and the like live outside the basics)
+                row = dict(m)
                 slim.append(row)
                 player_ids.update(p for p in (m.get("starters") or []) if p and p != "0")
                 player_ids.update((m.get("players_points") or {}).keys())
