@@ -260,6 +260,9 @@ a{color:#2346E8}a:hover{color:#1530B0}
                 <span class="wbadge" style="font-size: 11px; font-weight: 700; background: #2346E8; color: #FFFFFF; border-radius: 6px; padding: 2px 7px;">W</span>
                 <span class="sc num" style="font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-size: 28px; font-weight: 700; min-width: 76px; text-align: right;">{{g.bp}}</span>
               </div>
+              <sc-if value="{{g.hasSub}}" hint-placeholder-val="{{ false }}">
+                <div style="padding: 0 8px; font-size: 12px; font-weight: 600; color: #1530B0;">{{g.subText}}</div>
+              </sc-if>
               <div style="display: flex; align-items: center; gap: 10px; padding: 4px 8px 0; font-size: 13px; color: #5B6478;">
                 <span style="flex: none;">{{g.foot}}</span>
                 <span style="flex: 1; height: 6px; border-radius: 999px; background: #EEF1F6; overflow: hidden;"><span style="display: block; height: 100%; width: {{g.marginW}}; background: {{g.marginColor}}; border-radius: 999px;"></span></span>
@@ -1316,7 +1319,8 @@ class Component extends DCLogic {
         marginW: margin == null ? '0%' : Math.min(margin / 80, 1) * 100 + '%', marginColor: margin != null && margin >= 50 ? '#D9622B' : '#2346E8',
         ap: g.sc ? f2(g.ap) : (g.win === g.a ? 'W' : 'L'), bp: g.sc ? f2(g.bp) : (g.win === g.b ? 'W' : 'L'),
         aCls: tie ? '' : (g.win === g.a ? 'win' : 'lose'), bCls: tie ? '' : (g.win === g.b ? 'win' : 'lose'),
-        foot: tie ? 'Tied' : (g.sc ? ('Won by ' + f2(margin)) : 'Score not recorded') };
+        foot: tie ? 'Tied' : (g.sc ? ('Won by ' + f2(margin)) : 'Score not recorded'),
+        hasSub: !!(g.asub || g.bsub), subText: 'Auto-sub: ' + [g.asub ? latestName(g.a) + ', ' + g.asub : '', g.bsub ? latestName(g.b) + ', ' + g.bsub : ''].filter(Boolean).join(' · ') };
     });
 
     // ---------- head to head

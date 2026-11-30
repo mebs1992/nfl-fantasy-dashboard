@@ -93,6 +93,78 @@ def resolve_league(cfg, season):
     return None
 
 
+FLEX_SLOTS = {"FLEX": ("RB", "WR", "TE"), "SUPER_FLEX": ("QB", "RB", "WR", "TE"),
+              "REC_FLEX": ("WR", "TE"), "WRRB_FLEX": ("WR", "RB")}
+
+
+def slot_ok(slot, fpos):
+    return any(p in FLEX_SLOTS.get(slot, (slot,)) for p in (fpos or []))
+
+
+def week_stats(season, wk, key):
+    """Who played in a week, and Sleeper's projections for it."""
+    played, proj = set(), {}
+    try:
+        data = get(f"/stats/nfl/{season}/{wk}?season_type=regular", base="https://api.sleeper.app")
+        rows = data if isinstance(data, list) else [dict(player_id=k, stats=v) for k, v in (data or {}).items()]
+        for r in rows:
+            st = r.get("stats") or {}
+            if r.get("player_id") and (st.get("gp") or st.get("gms_active") or st.get("off_snp") or st.get(key)):
+                played.add(str(r["player_id"]))
+    except Exception as e:  # noqa: BLE001
+        print(f"Week {wk} stats unavailable: {e}")
+        return None, {}
+    try:
+        data = get(f"/projections/nfl/{season}/{wk}?season_type=regular"
+                   "&position[]=QB&position[]=RB&position[]=WR&position[]=TE&position[]=K&position[]=DEF",
+                   base="https://api.sleeper.app")
+        rows = data if isinstance(data, list) else [dict(player_id=k, stats=v) for k, v in (data or {}).items()]
+        for r in rows:
+            st = r.get("stats") or {}
+            if r.get("player_id") and st.get(key) is not None:
+                proj[str(r["player_id"])] = float(st[key])
+    except Exception as e:  # noqa: BLE001
+        print(f"Week {wk} projections unavailable: {e}")
+    return played, proj
+
+
+def apply_autosubs(ms, played, proj, slots, players, max_subs, week_done):
+    """Sleeper's auto-sub: a starter who didn't play is swapped for the
+    highest-projected bench player at an eligible position who did play.
+    Sleeper shows this in its app but not in the matchups feed."""
+    subs_made = 0
+    for m in ms:
+        starters = list(m.get("starters") or [])
+        spts = list(m.get("starters_points") or [])
+        pts_map = m.get("players_points") or {}
+        bench = [p for p in (m.get("players") or []) if p not in starters]
+        made = []
+        for i, sid in enumerate(starters):
+            if len(made) >= max_subs or i >= len(slots) or not sid or sid == "0":
+                continue
+            if (spts[i] if i < len(spts) else 0) or sid in played:
+                continue
+            # still to play this week? only sub once he's out (no projection) or the week is done
+            if not week_done and proj.get(sid):
+                continue
+            cands = [b for b in bench if b in played and slot_ok(slots[i], (players.get(b) or {}).get("fantasy_positions")
+                                                                   or [(players.get(b) or {}).get("position")])]
+            if not cands:
+                continue
+            best = max(cands, key=lambda b: (proj.get(b, 0), pts_map.get(b, 0) or 0))
+            gain = pts_map.get(best, 0) or 0
+            made.append({"slot": slots[i], "out": sid, "in": best, "pts": gain})
+            starters[i] = best
+            spts[i] = gain
+            bench.remove(best)
+        if made:
+            m["points_raw"] = m.get("points")
+            m["points"] = round((m.get("points") or 0) + sum(x["pts"] for x in made), 2)
+            m["starters"], m["starters_points"], m["autosubs"] = starters, spts, made
+            subs_made += len(made)
+    return subs_made
+
+
 def main():
     cfg = json.loads(CONFIG.read_text())
     state = get("/state/nfl")
@@ -164,6 +236,29 @@ def main():
             players[pid] = {"name": name, "pos": p.get("position"), "team": p.get("team"),
                             "fpos": p.get("fantasy_positions") or [p.get("position")]}
     save(out / "players.json", players)
+
+    # Auto-subs: rewrite each played week's matchups with Sleeper's sub rule applied.
+    max_subs = int((league.get("settings") or {}).get("max_subs") or 0)
+    if max_subs:
+        sc = league.get("scoring_settings") or {}
+        key = "pts_ppr" if sc.get("rec", 1) >= 1 else ("pts_half_ppr" if sc.get("rec", 1) >= 0.5 else "pts_std")
+        slots = [p for p in league.get("roster_positions", []) if p not in ("BN", "IR", "TAXI")]
+        now = datetime.now(timezone.utc)
+        for wk in range(1, min(current, upto) + 1):
+            f = out / f"matchups_wk{wk:02d}.json"
+            if not f.exists():
+                continue
+            ms = json.loads(f.read_text())
+            if not any((m.get("points") or 0) > 0 for m in ms):
+                continue
+            played, proj = week_stats(season, wk, key)
+            if played is None:
+                continue
+            week_done = wk < current or (now.weekday() == 1 and now.hour >= 5) or now.weekday() == 2
+            n = apply_autosubs(ms, played, proj, slots, allp, max_subs, week_done)
+            if n:
+                save(f, ms)
+                print(f"Week {wk}: applied {n} auto-sub(s)")
 
     # Live week: projections for players still to play (used by the Monday snapshot).
     live_wk = current if int(state.get("season", 0)) == season and state.get("season_type") == "regular" else 0

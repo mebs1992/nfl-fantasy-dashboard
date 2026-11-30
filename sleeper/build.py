@@ -105,6 +105,7 @@ def load_base():
 
 def load_sleeper(fmap):
     seasons = []
+    players_cache = {}
     for d in sorted(p for p in RAW.iterdir() if p.is_dir() and p.name.isdigit()):
         season = int(d.name)
         if season <= BASE_LAST:
@@ -164,10 +165,14 @@ def load_sleeper(fmap):
                     winner = franchise[x["roster_id"] if x["points"] > y["points"] else y["roster_id"]]
                 if winner and franchise[y["roster_id"]] == winner:
                     x, y = y, x
+                pinfo = players_cache.setdefault(season, json.loads((d / "players.json").read_text()) if (d / "players.json").exists() else {})
+                subtxt = lambda m: "; ".join(f"{pinfo.get(z['in'], {}).get('name', z['in'])} in for {pinfo.get(z['out'], {}).get('name', z['out'])} (+{z['pts']:.2f})"
+                                             for z in (m.get("autosubs") or []))
                 games.append(dict(season=season, week=wk, stage=stage, status=status,
                                   a=franchise[x["roster_id"]], a_name=name[x["roster_id"]], a_pts=round(x["points"] or 0, 2),
                                   b=franchise[y["roster_id"]], b_name=name[y["roster_id"]], b_pts=round(y["points"] or 0, 2),
-                                  winner=winner if status == "Final" else None, source="Sleeper"))
+                                  winner=winner if status == "Final" else None, source="Sleeper",
+                                  a_sub=subtxt(x), b_sub=subtxt(y)))
         # final placings once the bracket is settled
         placing = {}
         for b in wb_br:
@@ -499,7 +504,8 @@ def almanac(games, standings, champions, res, sleeper, generated):
         book=[dict(zip(["category", "record", "value", "detail"], r)) for r in res["book"]],
         names=[dict(zip(["franchise", "name", "seasons", "n", "current"], r)) for r in res["names"]],
         games=[dict(s=g["season"], w=g["week"], st=g["stage"][0], a=g["a"], an=g["a_name"], ap=g["a_pts"], b=g["b"], bn=g["b_name"],
-                    bp=g["b_pts"], win=g["winner"], sc=scored(g)) for g in games if decided(g)],
+                    bp=g["b_pts"], win=g["winner"], sc=scored(g), **({"asub": g["a_sub"]} if g.get("a_sub") else {}),
+                    **({"bsub": g["b_sub"]} if g.get("b_sub") else {})) for g in games if decided(g)],
         fun=fun_stats(games, standings, champions, res, sleeper),
         x=extra_stats(games, standings, champions, res, sleeper),
     )
