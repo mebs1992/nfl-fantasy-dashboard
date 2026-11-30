@@ -101,7 +101,7 @@
   ],
   "name": "Jaleel McLaughlin",
   "pos": "RB",
-  "team": "CLE"
+  "team": null
  },
  "11560": {
   "fpos": [
@@ -647,6 +647,15 @@
   "pos": "RB",
   "team": "NE"
  },
+ "12530": {
+  "fpos": [
+   "DB",
+   "WR"
+  ],
+  "name": "Travis Hunter",
+  "pos": "DB",
+  "team": "JAX"
+ },
  "12533": {
   "fpos": [
    "RB"
@@ -919,6 +928,14 @@
   "pos": "WR",
   "team": "CLE"
  },
+ "13394": {
+  "fpos": [
+   "WR"
+  ],
+  "name": "Josh Cameron",
+  "pos": "WR",
+  "team": "JAX"
+ },
  "13413": {
   "fpos": [
    "WR"
@@ -997,7 +1014,7 @@
   ],
   "name": "Brandin Cooks",
   "pos": "WR",
-  "team": null
+  "team": "SF"
  },
  "2216": {
   "fpos": [
@@ -1103,6 +1120,14 @@
   "pos": "WR",
   "team": "CHI"
  },
+ "4017": {
+  "fpos": [
+   "QB"
+  ],
+  "name": "Deshaun Watson",
+  "pos": "QB",
+  "team": "CLE"
+ },
  "4018": {
   "fpos": [
    "RB"
@@ -1150,6 +1175,14 @@
   "name": "Patrick Mahomes",
   "pos": "QB",
   "team": "KC"
+ },
+ "4066": {
+  "fpos": [
+   "TE"
+  ],
+  "name": "Evan Engram",
+  "pos": "TE",
+  "team": "DEN"
  },
  "4137": {
   "fpos": [
@@ -1469,7 +1502,7 @@
   ],
   "name": "Brandon Aiyuk",
   "pos": "WR",
-  "team": null
+  "team": "WAS"
  },
  "6804": {
   "fpos": [
@@ -1991,6 +2024,14 @@
   "pos": "QB",
   "team": "CAR"
  },
+ "9229": {
+  "fpos": [
+   "QB"
+  ],
+  "name": "Anthony Richardson Sr.",
+  "pos": "QB",
+  "team": "IND"
+ },
  "9480": {
   "fpos": [
    "TE"
@@ -2109,7 +2150,7 @@
   ],
   "name": "Aaron Rodgers",
   "pos": "QB",
-  "team": "PIT"
+  "team": null
  },
  "9753": {
   "fpos": [
