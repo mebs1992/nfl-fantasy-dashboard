@@ -58,14 +58,6 @@
   ]
  },
  {
-  "autosubs": [
-   {
-    "in": "10218",
-    "out": "6801",
-    "pts": 2.1,
-    "slot": "WR"
-   }
-  ],
   "custom_points": null,
   "matchup_id": 6,
   "players": [
@@ -101,7 +93,6 @@
    "9501": 4.0
   },
   "points": 134.22,
-  "points_raw": 132.12,
   "roster_id": 2,
   "starters": [
    "7523",
@@ -183,14 +174,6 @@
   ]
  },
  {
-  "autosubs": [
-   {
-    "in": "4039",
-    "out": "7002",
-    "pts": 13.8,
-    "slot": "FLEX"
-   }
-  ],
   "custom_points": null,
   "matchup_id": 5,
   "players": [
@@ -225,8 +208,7 @@
    "9482": 18.3,
    "9493": 0.0
   },
-  "points": 64.44,
-  "points_raw": 50.64,
+  "points": 50.64,
   "roster_id": 4,
   "starters": [
    "4984",
@@ -235,7 +217,7 @@
    "8134",
    "12499",
    "9482",
-   "4039",
+   "7002",
    "5045"
   ],
   "starters_points": [
@@ -245,7 +227,7 @@
    6.3,
    10.8,
    18.3,
-   13.8,
+   0.0,
    1.4
   ]
  },
