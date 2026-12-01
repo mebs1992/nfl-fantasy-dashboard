@@ -101,7 +101,7 @@
   ],
   "name": "Jaleel McLaughlin",
   "pos": "RB",
-  "team": null
+  "team": "LAC"
  },
  "11560": {
   "fpos": [
@@ -655,6 +655,14 @@
   "name": "Travis Hunter",
   "pos": "DB",
   "team": "JAX"
+ },
+ "12531": {
+  "fpos": [
+   "RB"
+  ],
+  "name": "Trevor Etienne",
+  "pos": "RB",
+  "team": "CAR"
  },
  "12533": {
   "fpos": [
@@ -1774,7 +1782,7 @@
   ],
   "name": "Dameon Pierce",
   "pos": "RB",
-  "team": null
+  "team": "CHI"
  },
  "8130": {
   "fpos": [
