@@ -103,6 +103,14 @@
   "pos": "RB",
   "team": "LAC"
  },
+ "11557": {
+  "fpos": [
+   "QB"
+  ],
+  "name": "Joe Milton",
+  "pos": "QB",
+  "team": "PHI"
+ },
  "11560": {
   "fpos": [
    "QB"
@@ -903,6 +911,14 @@
   "name": "Zachariah Branch",
   "pos": "WR",
   "team": "ATL"
+ },
+ "13322": {
+  "fpos": [
+   "TE"
+  ],
+  "name": "Sam Roush",
+  "pos": "TE",
+  "team": "CHI"
  },
  "13330": {
   "fpos": [
