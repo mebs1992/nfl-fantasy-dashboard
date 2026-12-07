@@ -1288,6 +1288,14 @@
   "pos": "QB",
   "team": "BAL"
  },
+ "4892": {
+  "fpos": [
+   "QB"
+  ],
+  "name": "Baker Mayfield",
+  "pos": "QB",
+  "team": "TB"
+ },
  "4943": {
   "fpos": [
    "QB"
@@ -1542,7 +1550,7 @@
   ],
   "name": "J.K. Dobbins",
   "pos": "RB",
-  "team": "DEN"
+  "team": "JAX"
  },
  "6813": {
   "fpos": [
@@ -1727,6 +1735,14 @@
   "name": "Rhamondre Stevenson",
   "pos": "RB",
   "team": "NE"
+ },
+ "7812": {
+  "fpos": [
+   "WR"
+  ],
+  "name": "Simi Fehoko",
+  "pos": "WR",
+  "team": "ARI"
  },
  "8110": {
   "fpos": [
