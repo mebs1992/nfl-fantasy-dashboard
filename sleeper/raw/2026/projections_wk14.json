@@ -1,0 +1,3328 @@
+{
+ "games": {
+  "10210": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "MIN",
+   "team": "NE"
+  },
+  "10213": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LAC",
+   "team": "LV"
+  },
+  "10218": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "WAS",
+   "team": "HOU"
+  },
+  "10219": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "PIT",
+   "team": "JAX"
+  },
+  "10220": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "PHI",
+   "team": "IND"
+  },
+  "10224": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "LAR",
+   "team": "SF"
+  },
+  "10226": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "KC",
+   "team": "CIN"
+  },
+  "10227": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "BAL",
+   "team": "TB"
+  },
+  "10229": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "CIN",
+   "team": "KC"
+  },
+  "10234": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LV",
+   "team": "LAC"
+  },
+  "10236": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "GB",
+   "team": "BUF"
+  },
+  "10859": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "TEN",
+   "team": "DET"
+  },
+  "10937": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "CLE",
+   "team": "ATL"
+  },
+  "11056": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "CHI",
+   "team": "MIA"
+  },
+  "11068": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "KC",
+   "team": "CIN"
+  },
+  "11157": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "NO",
+   "team": "CAR"
+  },
+  "11168": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "SF",
+   "team": "LAR"
+  },
+  "11199": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "WAS",
+   "team": "HOU"
+  },
+  "11201": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "ATL",
+   "team": "CLE"
+  },
+  "11237": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "TEN",
+   "team": "DET"
+  },
+  "11261": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "ATL",
+   "team": "CLE"
+  },
+  "11280": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "NYG",
+   "team": "SEA"
+  },
+  "11292": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "MIN",
+   "team": "NE"
+  },
+  "11306": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "SEA",
+   "team": "NYG"
+  },
+  "11320": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "WAS",
+   "team": "HOU"
+  },
+  "11370": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "BUF",
+   "team": "GB"
+  },
+  "11377": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "GB",
+   "team": "BUF"
+  },
+  "11433": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "NYJ",
+   "team": "DEN"
+  },
+  "11435": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "NYG",
+   "team": "SEA"
+  },
+  "11439": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LV",
+   "team": "LAC"
+  },
+  "11539": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "TEN",
+   "team": "DET"
+  },
+  "11557": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "IND",
+   "team": "PHI"
+  },
+  "11560": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "MIA",
+   "team": "CHI"
+  },
+  "11562": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "CAR",
+   "team": "NO"
+  },
+  "11563": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "NYJ",
+   "team": "DEN"
+  },
+  "11565": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "SEA",
+   "team": "NYG"
+  },
+  "11566": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "HOU",
+   "team": "WAS"
+  },
+  "11570": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "TB",
+   "team": "BAL"
+  },
+  "11571": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "DEN",
+   "team": "NYJ"
+  },
+  "11574": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LAC",
+   "team": "LV"
+  },
+  "11575": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "GB",
+   "team": "BUF"
+  },
+  "11576": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "DEN",
+   "team": "NYJ"
+  },
+  "11577": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "IND",
+   "team": "PHI"
+  },
+  "11579": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "CAR",
+   "team": "NO"
+  },
+  "11581": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "BUF",
+   "team": "GB"
+  },
+  "11583": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "NO",
+   "team": "CAR"
+  },
+  "11584": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "BAL",
+   "team": "TB"
+  },
+  "11586": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "SF",
+   "team": "LAR"
+  },
+  "11596": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "HOU",
+   "team": "WAS"
+  },
+  "11597": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "SEA",
+   "team": "NYG"
+  },
+  "11599": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "WAS",
+   "team": "HOU"
+  },
+  "11600": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "NO",
+   "team": "CAR"
+  },
+  "11603": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "NYG",
+   "team": "SEA"
+  },
+  "11604": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LAC",
+   "team": "LV"
+  },
+  "11608": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "DEN",
+   "team": "NYJ"
+  },
+  "11616": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "LAR",
+   "team": "SF"
+  },
+  "11617": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "ATL",
+   "team": "CLE"
+  },
+  "11618": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "BAL",
+   "team": "TB"
+  },
+  "11620": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "MIA",
+   "team": "CHI"
+  },
+  "11624": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "CIN",
+   "team": "KC"
+  },
+  "11625": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "DEN",
+   "team": "NYJ"
+  },
+  "11627": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "NYJ",
+   "team": "DEN"
+  },
+  "11628": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "WAS",
+   "team": "HOU"
+  },
+  "11629": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "TB",
+   "team": "BAL"
+  },
+  "11630": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "JAX",
+   "team": "PIT"
+  },
+  "11631": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "PIT",
+   "team": "JAX"
+  },
+  "11632": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "SEA",
+   "team": "NYG"
+  },
+  "11635": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LV",
+   "team": "LAC"
+  },
+  "11637": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "GB",
+   "team": "BUF"
+  },
+  "11643": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "CHI",
+   "team": "MIA"
+  },
+  "11646": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "NO",
+   "team": "CAR"
+  },
+  "11650": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "HOU",
+   "team": "WAS"
+  },
+  "11653": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "CAR",
+   "team": "NO"
+  },
+  "11655": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "SEA",
+   "team": "NYG"
+  },
+  "1166": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "NE",
+   "team": "MIN"
+  },
+  "11729": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "TEN",
+   "team": "DET"
+  },
+  "11762": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "PHI",
+   "team": "IND"
+  },
+  "11786": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "PIT",
+   "team": "JAX"
+  },
+  "11792": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "NE",
+   "team": "MIN"
+  },
+  "11834": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "CAR",
+   "team": "NO"
+  },
+  "11911": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "NE",
+   "team": "MIN"
+  },
+  "11942": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "HOU",
+   "team": "WAS"
+  },
+  "11994": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "BAL",
+   "team": "TB"
+  },
+  "12062": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "KC",
+   "team": "CIN"
+  },
+  "12185": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "PHI",
+   "team": "IND"
+  },
+  "12357": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "DET",
+   "team": "TEN"
+  },
+  "12467": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "LAR",
+   "team": "SF"
+  },
+  "12469": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "ATL",
+   "team": "CLE"
+  },
+  "12471": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "PHI",
+   "team": "IND"
+  },
+  "12472": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "ATL",
+   "team": "CLE"
+  },
+  "12473": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "NO",
+   "team": "CAR"
+  },
+  "12474": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "WAS",
+   "team": "HOU"
+  },
+  "12481": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "SEA",
+   "team": "NYG"
+  },
+  "12482": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "BUF",
+   "team": "GB"
+  },
+  "12483": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LAC",
+   "team": "LV"
+  },
+  "12485": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "BAL",
+   "team": "TB"
+  },
+  "12489": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "NYJ",
+   "team": "DEN"
+  },
+  "12490": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "PIT",
+   "team": "JAX"
+  },
+  "12491": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "MIN",
+   "team": "NE"
+  },
+  "12492": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "NYJ",
+   "team": "DEN"
+  },
+  "12493": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LV",
+   "team": "LAC"
+  },
+  "12494": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "CHI",
+   "team": "MIA"
+  },
+  "12495": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "CHI",
+   "team": "MIA"
+  },
+  "12496": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "NE",
+   "team": "MIN"
+  },
+  "12497": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "NYG",
+   "team": "SEA"
+  },
+  "12498": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "DEN",
+   "team": "NYJ"
+  },
+  "12499": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "DET",
+   "team": "TEN"
+  },
+  "12501": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "BUF",
+   "team": "GB"
+  },
+  "12502": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "DET",
+   "team": "TEN"
+  },
+  "12503": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "ATL",
+   "team": "CLE"
+  },
+  "12504": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "BUF",
+   "team": "GB"
+  },
+  "12506": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "ATL",
+   "team": "CLE"
+  },
+  "12507": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LV",
+   "team": "LAC"
+  },
+  "12509": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LV",
+   "team": "LAC"
+  },
+  "12512": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "ATL",
+   "team": "CLE"
+  },
+  "12514": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "BAL",
+   "team": "TB"
+  },
+  "12518": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "PHI",
+   "team": "IND"
+  },
+  "12519": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "MIA",
+   "team": "CHI"
+  },
+  "12520": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "DET",
+   "team": "TEN"
+  },
+  "12522": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "DET",
+   "team": "TEN"
+  },
+  "12524": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "ATL",
+   "team": "CLE"
+  },
+  "12526": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "NO",
+   "team": "CAR"
+  },
+  "12527": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LAC",
+   "team": "LV"
+  },
+  "12530": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "PIT",
+   "team": "JAX"
+  },
+  "12531": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "NO",
+   "team": "CAR"
+  },
+  "12533": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "HOU",
+   "team": "WAS"
+  },
+  "12534": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "MIA",
+   "team": "CHI"
+  },
+  "12535": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "TEN",
+   "team": "DET"
+  },
+  "12541": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LAC",
+   "team": "LV"
+  },
+  "12542": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "MIN",
+   "team": "NE"
+  },
+  "12543": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "KC",
+   "team": "CIN"
+  },
+  "12544": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "PIT",
+   "team": "JAX"
+  },
+  "12547": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "MIN",
+   "team": "NE"
+  },
+  "12634": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "LAR",
+   "team": "SF"
+  },
+  "1264": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "CIN",
+   "team": "KC"
+  },
+  "12658": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "GB",
+   "team": "BUF"
+  },
+  "12670": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LV",
+   "team": "LAC"
+  },
+  "12700": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "NE",
+   "team": "MIN"
+  },
+  "12713": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "MIN",
+   "team": "NE"
+  },
+  "12715": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "SEA",
+   "team": "NYG"
+  },
+  "12718": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "SF",
+   "team": "LAR"
+  },
+  "12765": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "GB",
+   "team": "BUF"
+  },
+  "12787": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "BAL",
+   "team": "TB"
+  },
+  "12817": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "CIN",
+   "team": "KC"
+  },
+  "12860": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LV",
+   "team": "LAC"
+  },
+  "12863": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "CIN",
+   "team": "KC"
+  },
+  "12889": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "CLE",
+   "team": "ATL"
+  },
+  "12939": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "NO",
+   "team": "CAR"
+  },
+  "12961": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "NO",
+   "team": "CAR"
+  },
+  "12969": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "MIN",
+   "team": "NE"
+  },
+  "13011": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "SF",
+   "team": "LAR"
+  },
+  "13013": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "BUF",
+   "team": "GB"
+  },
+  "13075": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "NE",
+   "team": "MIN"
+  },
+  "13079": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "MIA",
+   "team": "CHI"
+  },
+  "13101": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "TB",
+   "team": "BAL"
+  },
+  "13121": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "NE",
+   "team": "MIN"
+  },
+  "13122": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LAC",
+   "team": "LV"
+  },
+  "13150": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "IND",
+   "team": "PHI"
+  },
+  "13151": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "NYG",
+   "team": "SEA"
+  },
+  "13200": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "JAX",
+   "team": "PIT"
+  },
+  "13264": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "KC",
+   "team": "CIN"
+  },
+  "13268": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "TB",
+   "team": "BAL"
+  },
+  "13269": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LAC",
+   "team": "LV"
+  },
+  "13270": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "SF",
+   "team": "LAR"
+  },
+  "13273": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "TB",
+   "team": "BAL"
+  },
+  "13274": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "JAX",
+   "team": "PIT"
+  },
+  "13276": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "DEN",
+   "team": "NYJ"
+  },
+  "13277": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "CAR",
+   "team": "NO"
+  },
+  "13278": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "SF",
+   "team": "LAR"
+  },
+  "13279": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "DET",
+   "team": "TEN"
+  },
+  "13281": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "CAR",
+   "team": "NO"
+  },
+  "13282": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "KC",
+   "team": "CIN"
+  },
+  "13285": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "SEA",
+   "team": "NYG"
+  },
+  "13288": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "DET",
+   "team": "TEN"
+  },
+  "13293": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "TB",
+   "team": "BAL"
+  },
+  "13294": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "IND",
+   "team": "PHI"
+  },
+  "13296": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "CHI",
+   "team": "MIA"
+  },
+  "13298": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "ATL",
+   "team": "CLE"
+  },
+  "13299": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "PIT",
+   "team": "JAX"
+  },
+  "13302": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "TB",
+   "team": "BAL"
+  },
+  "13305": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LAC",
+   "team": "LV"
+  },
+  "13307": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "WAS",
+   "team": "HOU"
+  },
+  "13308": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "BAL",
+   "team": "TB"
+  },
+  "13311": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "CHI",
+   "team": "MIA"
+  },
+  "13317": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "BAL",
+   "team": "TB"
+  },
+  "13319": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "CAR",
+   "team": "NO"
+  },
+  "13320": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "CLE",
+   "team": "ATL"
+  },
+  "13322": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "MIA",
+   "team": "CHI"
+  },
+  "13324": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "TB",
+   "team": "BAL"
+  },
+  "13329": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LAC",
+   "team": "LV"
+  },
+  "13330": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "DEN",
+   "team": "NYJ"
+  },
+  "13333": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "PHI",
+   "team": "IND"
+  },
+  "13337": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "CIN",
+   "team": "KC"
+  },
+  "13338": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "CHI",
+   "team": "MIA"
+  },
+  "13345": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "NYJ",
+   "team": "DEN"
+  },
+  "13346": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "ATL",
+   "team": "CLE"
+  },
+  "13349": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "IND",
+   "team": "PHI"
+  },
+  "1339": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "IND",
+   "team": "PHI"
+  },
+  "13394": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "PIT",
+   "team": "JAX"
+  },
+  "13400": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "CHI",
+   "team": "MIA"
+  },
+  "13402": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "GB",
+   "team": "BUF"
+  },
+  "13403": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "CLE",
+   "team": "ATL"
+  },
+  "13405": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "CHI",
+   "team": "MIA"
+  },
+  "13408": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "PIT",
+   "team": "JAX"
+  },
+  "13411": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "MIA",
+   "team": "CHI"
+  },
+  "13413": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "CIN",
+   "team": "KC"
+  },
+  "13414": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "LAR",
+   "team": "SF"
+  },
+  "13419": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "CIN",
+   "team": "KC"
+  },
+  "13420": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "CAR",
+   "team": "NO"
+  },
+  "13421": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "MIN",
+   "team": "NE"
+  },
+  "13423": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "JAX",
+   "team": "PIT"
+  },
+  "13433": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "JAX",
+   "team": "PIT"
+  },
+  "13434": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "CHI",
+   "team": "MIA"
+  },
+  "13477": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "KC",
+   "team": "CIN"
+  },
+  "13491": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "JAX",
+   "team": "PIT"
+  },
+  "13516": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "NE",
+   "team": "MIN"
+  },
+  "13545": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "BUF",
+   "team": "GB"
+  },
+  "13554": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "PIT",
+   "team": "JAX"
+  },
+  "13577": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "NYJ",
+   "team": "DEN"
+  },
+  "13580": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "ATL",
+   "team": "CLE"
+  },
+  "13603": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "SEA",
+   "team": "NYG"
+  },
+  "13621": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "ATL",
+   "team": "CLE"
+  },
+  "1373": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "DEN",
+   "team": "NYJ"
+  },
+  "13770": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "BUF",
+   "team": "GB"
+  },
+  "1379": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "LAR",
+   "team": "SF"
+  },
+  "13825": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "DEN",
+   "team": "NYJ"
+  },
+  "13833": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "SEA",
+   "team": "NYG"
+  },
+  "13968": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "HOU",
+   "team": "WAS"
+  },
+  "14026": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "CHI",
+   "team": "MIA"
+  },
+  "1433": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "SF",
+   "team": "LAR"
+  },
+  "1466": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "CIN",
+   "team": "KC"
+  },
+  "1479": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "LAR",
+   "team": "SF"
+  },
+  "1945": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "JAX",
+   "team": "PIT"
+  },
+  "2020": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "MIA",
+   "team": "CHI"
+  },
+  "2216": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "LAR",
+   "team": "SF"
+  },
+  "2359": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "PIT",
+   "team": "JAX"
+  },
+  "2449": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "HOU",
+   "team": "WAS"
+  },
+  "2505": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "NO",
+   "team": "CAR"
+  },
+  "2747": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "NYG",
+   "team": "SEA"
+  },
+  "2750": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "TEN",
+   "team": "DET"
+  },
+  "3048": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "SEA",
+   "team": "NYG"
+  },
+  "3155": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "PHI",
+   "team": "IND"
+  },
+  "3163": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "TEN",
+   "team": "DET"
+  },
+  "3198": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "TB",
+   "team": "BAL"
+  },
+  "3200": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "DEN",
+   "team": "NYJ"
+  },
+  "3202": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "CLE",
+   "team": "ATL"
+  },
+  "3214": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "MIN",
+   "team": "NE"
+  },
+  "3257": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "TB",
+   "team": "BAL"
+  },
+  "3258": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "TB",
+   "team": "BAL"
+  },
+  "3271": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "SF",
+   "team": "LAR"
+  },
+  "3286": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "LAR",
+   "team": "SF"
+  },
+  "3451": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "WAS",
+   "team": "HOU"
+  },
+  "3634": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "MIA",
+   "team": "CHI"
+  },
+  "3678": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "NYJ",
+   "team": "DEN"
+  },
+  "4033": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LV",
+   "team": "LAC"
+  },
+  "4034": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "LAR",
+   "team": "SF"
+  },
+  "4035": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "CAR",
+   "team": "NO"
+  },
+  "4037": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "BAL",
+   "team": "TB"
+  },
+  "4039": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "NYG",
+   "team": "SEA"
+  },
+  "4046": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "CIN",
+   "team": "KC"
+  },
+  "4066": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "NYJ",
+   "team": "DEN"
+  },
+  "4144": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "BUF",
+   "team": "GB"
+  },
+  "4147": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "KC",
+   "team": "CIN"
+  },
+  "4177": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "MIN",
+   "team": "NE"
+  },
+  "4189": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "NYG",
+   "team": "SEA"
+  },
+  "4195": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "IND",
+   "team": "PHI"
+  },
+  "4199": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "NE",
+   "team": "MIN"
+  },
+  "421": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "SF",
+   "team": "LAR"
+  },
+  "4217": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "LAR",
+   "team": "SF"
+  },
+  "4314": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "IND",
+   "team": "PHI"
+  },
+  "4351": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "DEN",
+   "team": "NYJ"
+  },
+  "4353": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "SEA",
+   "team": "NYG"
+  },
+  "4443": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "PHI",
+   "team": "IND"
+  },
+  "4602": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "JAX",
+   "team": "PIT"
+  },
+  "4663": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "HOU",
+   "team": "WAS"
+  },
+  "4866": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "IND",
+   "team": "PHI"
+  },
+  "4892": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "BAL",
+   "team": "TB"
+  },
+  "4943": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "NYG",
+   "team": "SEA"
+  },
+  "4972": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "JAX",
+   "team": "PIT"
+  },
+  "4981": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "DET",
+   "team": "TEN"
+  },
+  "4983": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "GB",
+   "team": "BUF"
+  },
+  "4984": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "GB",
+   "team": "BUF"
+  },
+  "4993": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "KC",
+   "team": "CIN"
+  },
+  "4995": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LAC",
+   "team": "LV"
+  },
+  "5001": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "WAS",
+   "team": "HOU"
+  },
+  "5012": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "TB",
+   "team": "BAL"
+  },
+  "5045": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "NYJ",
+   "team": "DEN"
+  },
+  "5095": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "CHI",
+   "team": "MIA"
+  },
+  "5119": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "DEN",
+   "team": "NYJ"
+  },
+  "5133": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "TEN",
+   "team": "DET"
+  },
+  "5189": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "LAR",
+   "team": "SF"
+  },
+  "5844": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "NE",
+   "team": "MIN"
+  },
+  "5846": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "JAX",
+   "team": "PIT"
+  },
+  "5850": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "BUF",
+   "team": "GB"
+  },
+  "5857": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "CAR",
+   "team": "NO"
+  },
+  "5872": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "LAR",
+   "team": "SF"
+  },
+  "5892": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "WAS",
+   "team": "HOU"
+  },
+  "5906": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "GB",
+   "team": "BUF"
+  },
+  "5938": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "NYJ",
+   "team": "DEN"
+  },
+  "5947": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "PIT",
+   "team": "JAX"
+  },
+  "5967": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "DET",
+   "team": "TEN"
+  },
+  "5970": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "GB",
+   "team": "BUF"
+  },
+  "5985": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "WAS",
+   "team": "HOU"
+  },
+  "5995": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "TB",
+   "team": "BAL"
+  },
+  "6001": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "KC",
+   "team": "CIN"
+  },
+  "6012": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "JAX",
+   "team": "PIT"
+  },
+  "6039": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "GB",
+   "team": "BUF"
+  },
+  "6083": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LAC",
+   "team": "LV"
+  },
+  "6130": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "SEA",
+   "team": "NYG"
+  },
+  "6271": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "CLE",
+   "team": "ATL"
+  },
+  "6323": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "DEN",
+   "team": "NYJ"
+  },
+  "6427": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "PHI",
+   "team": "IND"
+  },
+  "6451": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "MIA",
+   "team": "CHI"
+  },
+  "6528": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "DET",
+   "team": "TEN"
+  },
+  "6650": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "BAL",
+   "team": "TB"
+  },
+  "6770": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "KC",
+   "team": "CIN"
+  },
+  "6783": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "ATL",
+   "team": "CLE"
+  },
+  "6790": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "MIA",
+   "team": "CHI"
+  },
+  "6794": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "NE",
+   "team": "MIN"
+  },
+  "6797": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LV",
+   "team": "LAC"
+  },
+  "6798": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "CHI",
+   "team": "MIA"
+  },
+  "6801": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "KC",
+   "team": "CIN"
+  },
+  "6803": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "HOU",
+   "team": "WAS"
+  },
+  "6804": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "BUF",
+   "team": "GB"
+  },
+  "6806": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "PIT",
+   "team": "JAX"
+  },
+  "6813": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "PHI",
+   "team": "IND"
+  },
+  "6819": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "JAX",
+   "team": "PIT"
+  },
+  "6853": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "HOU",
+   "team": "WAS"
+  },
+  "6865": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "SF",
+   "team": "LAR"
+  },
+  "6869": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "NYJ",
+   "team": "DEN"
+  },
+  "6918": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "MIA",
+   "team": "CHI"
+  },
+  "6927": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "PHI",
+   "team": "IND"
+  },
+  "6931": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "NE",
+   "team": "MIN"
+  },
+  "7002": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "CAR",
+   "team": "NO"
+  },
+  "7021": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "JAX",
+   "team": "PIT"
+  },
+  "7039": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "NE",
+   "team": "MIN"
+  },
+  "7042": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "GB",
+   "team": "BUF"
+  },
+  "7075": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "CLE",
+   "team": "ATL"
+  },
+  "7090": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "SEA",
+   "team": "NYG"
+  },
+  "7496": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "PHI",
+   "team": "IND"
+  },
+  "7521": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "CLE",
+   "team": "ATL"
+  },
+  "7523": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "PIT",
+   "team": "JAX"
+  },
+  "7525": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "IND",
+   "team": "PHI"
+  },
+  "7526": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "NYJ",
+   "team": "DEN"
+  },
+  "7531": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "NO",
+   "team": "CAR"
+  },
+  "7536": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "PIT",
+   "team": "JAX"
+  },
+  "7543": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "CAR",
+   "team": "NO"
+  },
+  "7547": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "TEN",
+   "team": "DET"
+  },
+  "7553": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "CLE",
+   "team": "ATL"
+  },
+  "7562": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "SF",
+   "team": "LAR"
+  },
+  "7564": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "KC",
+   "team": "CIN"
+  },
+  "7568": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "WAS",
+   "team": "HOU"
+  },
+  "7569": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "WAS",
+   "team": "HOU"
+  },
+  "7571": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "TB",
+   "team": "BAL"
+  },
+  "7587": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "HOU",
+   "team": "WAS"
+  },
+  "7594": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "NO",
+   "team": "CAR"
+  },
+  "7595": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "ATL",
+   "team": "CLE"
+  },
+  "7596": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "IND",
+   "team": "PHI"
+  },
+  "7600": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "JAX",
+   "team": "PIT"
+  },
+  "7602": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "DET",
+   "team": "TEN"
+  },
+  "7608": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "CLE",
+   "team": "ATL"
+  },
+  "7611": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "MIN",
+   "team": "NE"
+  },
+  "7694": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "NO",
+   "team": "CAR"
+  },
+  "7716": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "HOU",
+   "team": "WAS"
+  },
+  "7720": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "DEN",
+   "team": "NYJ"
+  },
+  "7828": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "CIN",
+   "team": "KC"
+  },
+  "7839": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "KC",
+   "team": "CIN"
+  },
+  "7842": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "LAR",
+   "team": "SF"
+  },
+  "7891": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "TEN",
+   "team": "DET"
+  },
+  "7946": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "SF",
+   "team": "LAR"
+  },
+  "8025": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "NYJ",
+   "team": "DEN"
+  },
+  "8111": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "BAL",
+   "team": "TB"
+  },
+  "8112": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "CLE",
+   "team": "ATL"
+  },
+  "8117": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "CHI",
+   "team": "MIA"
+  },
+  "8119": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "CLE",
+   "team": "ATL"
+  },
+  "8121": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "MIN",
+   "team": "NE"
+  },
+  "8127": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LV",
+   "team": "LAC"
+  },
+  "8131": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "SEA",
+   "team": "NYG"
+  },
+  "8134": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "GB",
+   "team": "BUF"
+  },
+  "8135": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "HOU",
+   "team": "WAS"
+  },
+  "8136": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "HOU",
+   "team": "WAS"
+  },
+  "8138": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "GB",
+   "team": "BUF"
+  },
+  "8144": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "CAR",
+   "team": "NO"
+  },
+  "8145": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "DEN",
+   "team": "NYJ"
+  },
+  "8146": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "DEN",
+   "team": "NYJ"
+  },
+  "8147": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "NO",
+   "team": "CAR"
+  },
+  "8148": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "TEN",
+   "team": "DET"
+  },
+  "8150": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "SF",
+   "team": "LAR"
+  },
+  "8151": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "CIN",
+   "team": "KC"
+  },
+  "8155": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "DEN",
+   "team": "NYJ"
+  },
+  "8167": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "BUF",
+   "team": "GB"
+  },
+  "8168": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "BUF",
+   "team": "GB"
+  },
+  "8172": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "CHI",
+   "team": "MIA"
+  },
+  "8177": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "IND",
+   "team": "PHI"
+  },
+  "8180": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LAC",
+   "team": "LV"
+  },
+  "8181": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LAC",
+   "team": "LV"
+  },
+  "8183": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "LAR",
+   "team": "SF"
+  },
+  "8195": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "SF",
+   "team": "LAR"
+  },
+  "8204": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "BUF",
+   "team": "GB"
+  },
+  "8205": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "TEN",
+   "team": "DET"
+  },
+  "8208": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "NYJ",
+   "team": "DEN"
+  },
+  "8210": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "HOU",
+   "team": "WAS"
+  },
+  "8219": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "DEN",
+   "team": "NYJ"
+  },
+  "8223": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "NYG",
+   "team": "SEA"
+  },
+  "8225": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "DET",
+   "team": "TEN"
+  },
+  "8228": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "JAX",
+   "team": "PIT"
+  },
+  "8250": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "TEN",
+   "team": "DET"
+  },
+  "8254": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "DET",
+   "team": "TEN"
+  },
+  "8259": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LV",
+   "team": "LAC"
+  },
+  "829": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "CLE",
+   "team": "ATL"
+  },
+  "8408": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "NE",
+   "team": "MIN"
+  },
+  "8414": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "IND",
+   "team": "PHI"
+  },
+  "8484": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "BAL",
+   "team": "TB"
+  },
+  "8489": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "PHI",
+   "team": "IND"
+  },
+  "8500": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "CIN",
+   "team": "KC"
+  },
+  "8523": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "CLE",
+   "team": "ATL"
+  },
+  "8527": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LAC",
+   "team": "LV"
+  },
+  "8676": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "NYG",
+   "team": "SEA"
+  },
+  "8861": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "NYG",
+   "team": "SEA"
+  },
+  "9221": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "TEN",
+   "team": "DET"
+  },
+  "9224": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "KC",
+   "team": "CIN"
+  },
+  "9225": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "IND",
+   "team": "PHI"
+  },
+  "9228": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "NO",
+   "team": "CAR"
+  },
+  "9229": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "PHI",
+   "team": "IND"
+  },
+  "9479": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "JAX",
+   "team": "PIT"
+  },
+  "9480": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "PIT",
+   "team": "JAX"
+  },
+  "9482": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LAC",
+   "team": "LV"
+  },
+  "9484": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "BUF",
+   "team": "GB"
+  },
+  "9487": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "PIT",
+   "team": "JAX"
+  },
+  "9488": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "NYG",
+   "team": "SEA"
+  },
+  "9494": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "NYJ",
+   "team": "DEN"
+  },
+  "9500": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "CIN",
+   "team": "KC"
+  },
+  "9501": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "MIN",
+   "team": "NE"
+  },
+  "9502": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "WAS",
+   "team": "HOU"
+  },
+  "9504": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "WAS",
+   "team": "HOU"
+  },
+  "9506": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "BAL",
+   "team": "TB"
+  },
+  "9509": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "CLE",
+   "team": "ATL"
+  },
+  "9510": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "JAX",
+   "team": "PIT"
+  },
+  "9511": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LV",
+   "team": "LAC"
+  },
+  "9753": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "NYG",
+   "team": "SEA"
+  },
+  "9754": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LV",
+   "team": "LAC"
+  },
+  "9756": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "NE",
+   "team": "MIN"
+  },
+  "9758": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "WAS",
+   "team": "HOU"
+  },
+  "9997": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "TB",
+   "team": "BAL"
+  },
+  "ATL": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "CLE",
+   "team": "ATL"
+  },
+  "BAL": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "TB",
+   "team": "BAL"
+  },
+  "BUF": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "GB",
+   "team": "BUF"
+  },
+  "CAR": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "NO",
+   "team": "CAR"
+  },
+  "CHI": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "MIA",
+   "team": "CHI"
+  },
+  "CIN": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "KC",
+   "team": "CIN"
+  },
+  "CLE": {
+   "date": "2026-12-13",
+   "game_id": "202611408",
+   "opponent": "ATL",
+   "team": "CLE"
+  },
+  "DEN": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "NYJ",
+   "team": "DEN"
+  },
+  "DET": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "TEN",
+   "team": "DET"
+  },
+  "GB": {
+   "date": "2026-12-13",
+   "game_id": "202611412",
+   "opponent": "BUF",
+   "team": "GB"
+  },
+  "HOU": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "WAS",
+   "team": "HOU"
+  },
+  "IND": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "PHI",
+   "team": "IND"
+  },
+  "JAX": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "PIT",
+   "team": "JAX"
+  },
+  "KC": {
+   "date": "2026-12-13",
+   "game_id": "202611407",
+   "opponent": "CIN",
+   "team": "KC"
+  },
+  "LAC": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LV",
+   "team": "LAC"
+  },
+  "LAR": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "SF",
+   "team": "LAR"
+  },
+  "LV": {
+   "date": "2026-12-13",
+   "game_id": "202611425",
+   "opponent": "LAC",
+   "team": "LV"
+  },
+  "MIA": {
+   "date": "2026-12-13",
+   "game_id": "202611419",
+   "opponent": "CHI",
+   "team": "MIA"
+  },
+  "MIN": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "NE",
+   "team": "MIN"
+  },
+  "NE": {
+   "date": "2026-12-10",
+   "game_id": "202611421",
+   "opponent": "MIN",
+   "team": "NE"
+  },
+  "NO": {
+   "date": "2026-12-13",
+   "game_id": "202611405",
+   "opponent": "CAR",
+   "team": "NO"
+  },
+  "NYG": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "SEA",
+   "team": "NYG"
+  },
+  "NYJ": {
+   "date": "2026-12-13",
+   "game_id": "202611424",
+   "opponent": "DEN",
+   "team": "NYJ"
+  },
+  "PHI": {
+   "date": "2026-12-13",
+   "game_id": "202611426",
+   "opponent": "IND",
+   "team": "PHI"
+  },
+  "PIT": {
+   "date": "2026-12-14",
+   "game_id": "202611415",
+   "opponent": "JAX",
+   "team": "PIT"
+  },
+  "SEA": {
+   "date": "2026-12-13",
+   "game_id": "202611430",
+   "opponent": "NYG",
+   "team": "SEA"
+  },
+  "SF": {
+   "date": "2026-12-13",
+   "game_id": "202611431",
+   "opponent": "LAR",
+   "team": "SF"
+  },
+  "TB": {
+   "date": "2026-12-13",
+   "game_id": "202611403",
+   "opponent": "BAL",
+   "team": "TB"
+  },
+  "TEN": {
+   "date": "2026-12-13",
+   "game_id": "202611411",
+   "opponent": "DET",
+   "team": "TEN"
+  },
+  "WAS": {
+   "date": "2026-12-13",
+   "game_id": "202611435",
+   "opponent": "HOU",
+   "team": "WAS"
+  }
+ },
+ "played": [],
+ "proj": {
+  "10210": 0.38,
+  "10213": 9.84,
+  "10218": 5.52,
+  "10219": 5.39,
+  "10220": 0.27,
+  "10224": 0.1,
+  "10226": 4.26,
+  "10227": 0.2,
+  "10229": 13.17,
+  "10234": 0.63,
+  "10236": 9.42,
+  "10859": 13.42,
+  "10937": 5.72,
+  "11056": 0.95,
+  "11068": 0.24,
+  "11157": 0.31,
+  "11168": 4.01,
+  "11199": 1.64,
+  "11201": 1.97,
+  "11237": 0.32,
+  "11261": 7.16,
+  "11280": 0.14,
+  "11292": 12.29,
+  "11306": 0.45,
+  "11320": 0.17,
+  "11370": 2.74,
+  "11377": 1.04,
+  "11433": 1.37,
+  "11435": 3.91,
+  "11439": 1.06,
+  "11539": 9.02,
+  "11557": 15.17,
+  "11560": 22.16,
+  "11562": 13.76,
+  "11563": 16.1,
+  "11565": 12.26,
+  "11566": 17.8,
+  "11570": 0.26,
+  "11571": 0.36,
+  "11574": 0.47,
+  "11575": 0.95,
+  "11576": 8.48,
+  "11577": 4.41,
+  "11579": 8.72,
+  "11581": 1.57,
+  "11583": 6.1,
+  "11584": 16.58,
+  "11586": 13.65,
+  "11596": 1.13,
+  "11597": 1.12,
+  "11599": 0.18,
+  "11600": 0.32,
+  "11603": 7.15,
+  "11604": 19.79,
+  "11608": 0.64,
+  "11616": 0.02,
+  "11617": 0.23,
+  "11618": 3.11,
+  "11620": 14.1,
+  "11624": 6.34,
+  "11625": 7.78,
+  "11627": 2.35,
+  "11628": 6.73,
+  "11629": 3.02,
+  "11630": 1.59,
+  "11631": 3.84,
+  "11632": 13.09,
+  "11635": 12.18,
+  "11637": 7.75,
+  "11643": 2.7,
+  "11646": 13.21,
+  "11650": 0.41,
+  "11653": 6.99,
+  "11655": 6.21,
+  "1166": 17.39,
+  "11729": 3.15,
+  "11762": 7.19,
+  "11786": 9.01,
+  "11792": 8.75,
+  "11834": 8.15,
+  "11911": 0.85,
+  "11942": 0.69,
+  "11994": 0.46,
+  "12062": 0.56,
+  "12185": 9.23,
+  "12357": 0.12,
+  "12467": 0.39,
+  "12469": 8.5,
+  "12471": 2.65,
+  "12472": 0.37,
+  "12473": 3.99,
+  "12474": 8.24,
+  "12481": 8.57,
+  "12482": 3.93,
+  "12483": 6.34,
+  "12485": 2.86,
+  "12489": 8.78,
+  "12490": 13.33,
+  "12491": 4.88,
+  "12492": 10.17,
+  "12493": 5.13,
+  "12494": 10.04,
+  "12495": 11.23,
+  "12496": 3.89,
+  "12497": 2.47,
+  "12498": 6.33,
+  "12499": 8.92,
+  "12501": 15.39,
+  "12502": 8.0,
+  "12503": 0.99,
+  "12504": 1.07,
+  "12506": 10.46,
+  "12507": 12.25,
+  "12509": 8.32,
+  "12512": 12.3,
+  "12514": 10.26,
+  "12518": 10.83,
+  "12519": 16.93,
+  "12520": 4.23,
+  "12522": 17.57,
+  "12524": 13.47,
+  "12526": 15.25,
+  "12527": 15.4,
+  "12530": 3.18,
+  "12531": 0.52,
+  "12533": 8.92,
+  "12534": 7.88,
+  "12535": 4.32,
+  "12541": 1.07,
+  "12542": 1.59,
+  "12543": 0.54,
+  "12544": 1.44,
+  "12547": 1.96,
+  "12634": 2.94,
+  "1264": 8.32,
+  "12658": 0.85,
+  "12670": 1.89,
+  "12700": 1.96,
+  "12713": 6.41,
+  "12715": 0.79,
+  "12718": 9.18,
+  "12765": 0.65,
+  "12787": 0.93,
+  "12817": 0.81,
+  "12860": 0.29,
+  "12863": 0.31,
+  "12889": 0.23,
+  "12939": 0.22,
+  "12961": 7.84,
+  "12969": 1.0,
+  "13011": 0.11,
+  "13013": 0.52,
+  "13075": 1.82,
+  "13079": 0.27,
+  "13101": 0.05,
+  "13121": 0.65,
+  "13122": 0.29,
+  "13150": 5.71,
+  "13151": 0.25,
+  "13200": 0.3,
+  "13264": 2.14,
+  "13268": 0.48,
+  "13269": 18.06,
+  "13270": 3.31,
+  "13273": 2.72,
+  "13274": 7.67,
+  "13276": 9.89,
+  "13277": 0.97,
+  "13278": 3.9,
+  "13279": 15.76,
+  "13281": 8.55,
+  "13282": 1.43,
+  "13285": 6.68,
+  "13288": 1.94,
+  "13293": 6.49,
+  "13294": 7.68,
+  "13296": 9.75,
+  "13298": 10.19,
+  "13299": 2.59,
+  "13302": 0.2,
+  "13305": 5.66,
+  "13307": 1.0,
+  "13308": 0.11,
+  "13311": 5.44,
+  "13317": 6.03,
+  "13319": 1.84,
+  "13320": 2.49,
+  "13322": 8.93,
+  "13324": 2.47,
+  "13329": 0.39,
+  "13330": 4.18,
+  "13333": 2.65,
+  "13337": 7.44,
+  "13338": 4.19,
+  "13345": 13.53,
+  "13346": 9.97,
+  "13349": 2.66,
+  "1339": 4.93,
+  "13394": 5.51,
+  "13400": 0.42,
+  "13402": 0.06,
+  "13403": 2.24,
+  "13405": 0.81,
+  "13408": 1.24,
+  "13411": 3.49,
+  "13413": 2.84,
+  "13414": 4.17,
+  "13419": 0.71,
+  "13420": 0.14,
+  "13421": 3.99,
+  "13423": 0.14,
+  "13433": 0.11,
+  "13434": 1.08,
+  "13477": 0.12,
+  "13491": 0.14,
+  "13516": 0.11,
+  "13545": 8.02,
+  "13554": 0.1,
+  "13577": 0.22,
+  "13580": 0.38,
+  "13603": 0.01,
+  "13621": 0.05,
+  "1373": 16.47,
+  "13770": 1.09,
+  "1379": 1.79,
+  "13825": 0.01,
+  "13833": 6.83,
+  "13968": 8.23,
+  "14026": 0.99,
+  "1433": 6.74,
+  "1466": 12.73,
+  "1479": 6.08,
+  "1945": 6.9,
+  "2020": 8.6,
+  "2216": 15.01,
+  "2359": 0.65,
+  "2449": 12.47,
+  "2505": 8.46,
+  "2747": 8.41,
+  "2750": 0.48,
+  "3048": 0.08,
+  "3155": 6.54,
+  "3163": 20.15,
+  "3198": 14.29,
+  "3200": 0.78,
+  "3202": 2.58,
+  "3214": 7.6,
+  "3257": 12.54,
+  "3258": 0.11,
+  "3271": 8.1,
+  "3286": 1.13,
+  "3451": 8.96,
+  "3634": 8.07,
+  "3678": 7.28,
+  "4033": 4.46,
+  "4034": 18.91,
+  "4035": 3.75,
+  "4037": 8.41,
+  "4039": 6.19,
+  "4046": 20.08,
+  "4066": 5.48,
+  "4144": 2.07,
+  "4147": 7.75,
+  "4177": 7.84,
+  "4189": 1.46,
+  "4195": 7.08,
+  "4199": 10.6,
+  "421": 14.52,
+  "4217": 13.59,
+  "4314": 0.92,
+  "4351": 0.1,
+  "4353": 0.3,
+  "4443": 0.67,
+  "4602": 0.09,
+  "4663": 6.17,
+  "4866": 14.76,
+  "4892": 15.73,
+  "4943": 16.46,
+  "4972": 11.98,
+  "4981": 5.32,
+  "4983": 12.54,
+  "4984": 20.51,
+  "4993": 7.5,
+  "4995": 0.71,
+  "5001": 8.58,
+  "5012": 8.25,
+  "5045": 5.78,
+  "5095": 5.77,
+  "5119": 7.07,
+  "5133": 0.13,
+  "5189": 7.91,
+  "5844": 11.2,
+  "5846": 9.05,
+  "5850": 11.24,
+  "5857": 3.54,
+  "5872": 8.85,
+  "5892": 9.57,
+  "5906": 3.2,
+  "5938": 1.04,
+  "5947": 8.43,
+  "5967": 15.4,
+  "5970": 0.57,
+  "5985": 2.32,
+  "5995": 7.38,
+  "6001": 3.92,
+  "6012": 0.04,
+  "6039": 5.12,
+  "6083": 9.33,
+  "6130": 2.67,
+  "6271": 1.6,
+  "6323": 0.08,
+  "6427": 6.68,
+  "6451": 2.41,
+  "6528": 7.64,
+  "6650": 7.96,
+  "6770": 19.69,
+  "6783": 3.6,
+  "6790": 16.39,
+  "6794": 18.1,
+  "6797": 16.92,
+  "6798": 0.19,
+  "6801": 15.45,
+  "6803": 3.53,
+  "6804": 18.26,
+  "6806": 3.68,
+  "6813": 15.74,
+  "6819": 6.62,
+  "6853": 4.64,
+  "6865": 6.63,
+  "6869": 2.79,
+  "6918": 2.46,
+  "6927": 0.91,
+  "6931": 1.51,
+  "7002": 7.09,
+  "7021": 8.2,
+  "7039": 0.37,
+  "7042": 7.95,
+  "7075": 0.59,
+  "7090": 1.89,
+  "7496": 1.14,
+  "7521": 0.96,
+  "7523": 18.42,
+  "7525": 14.98,
+  "7526": 10.36,
+  "7531": 0.08,
+  "7536": 0.46,
+  "7543": 9.53,
+  "7547": 21.74,
+  "7553": 7.51,
+  "7562": 3.12,
+  "7564": 17.3,
+  "7568": 0.23,
+  "7569": 15.77,
+  "7571": 6.15,
+  "7587": 1.65,
+  "7594": 18.67,
+  "7595": 0.73,
+  "7596": 1.36,
+  "7600": 7.97,
+  "7602": 0.18,
+  "7608": 0.94,
+  "7611": 14.59,
+  "7694": 5.15,
+  "7716": 1.86,
+  "7720": 0.1,
+  "7828": 4.0,
+  "7839": 8.11,
+  "7842": 1.7,
+  "7891": 1.94,
+  "7946": 0.11,
+  "8025": 0.86,
+  "8111": 6.72,
+  "8112": 13.74,
+  "8117": 2.07,
+  "8119": 6.07,
+  "8121": 8.11,
+  "8127": 3.96,
+  "8131": 11.84,
+  "8134": 9.16,
+  "8135": 7.79,
+  "8136": 4.7,
+  "8138": 16.48,
+  "8144": 13.7,
+  "8145": 0.58,
+  "8146": 13.63,
+  "8147": 1.08,
+  "8148": 14.14,
+  "8150": 9.69,
+  "8151": 23.06,
+  "8155": 11.49,
+  "8167": 16.11,
+  "8168": 0.45,
+  "8172": 6.11,
+  "8177": 1.12,
+  "8180": 3.54,
+  "8181": 0.73,
+  "8183": 19.58,
+  "8195": 0.37,
+  "8204": 0.24,
+  "8205": 1.72,
+  "8208": 2.52,
+  "8210": 9.24,
+  "8219": 0.54,
+  "8223": 2.31,
+  "8225": 2.12,
+  "8228": 11.73,
+  "8250": 0.33,
+  "8254": 0.35,
+  "8259": 7.72,
+  "829": 10.65,
+  "8408": 9.92,
+  "8414": 0.14,
+  "8484": 0.04,
+  "8489": 0.55,
+  "8500": 0.06,
+  "8523": 0.17,
+  "8527": 0.56,
+  "8676": 5.69,
+  "8861": 0.1,
+  "9221": 29.69,
+  "9224": 10.26,
+  "9225": 3.92,
+  "9228": 18.86,
+  "9229": 14.68,
+  "9479": 5.29,
+  "9480": 9.08,
+  "9482": 6.77,
+  "9484": 10.57,
+  "9487": 14.01,
+  "9488": 23.56,
+  "9494": 3.89,
+  "9500": 8.84,
+  "9501": 7.16,
+  "9502": 7.15,
+  "9504": 3.41,
+  "9506": 4.99,
+  "9509": 19.2,
+  "9510": 0.09,
+  "9511": 6.71,
+  "9753": 14.19,
+  "9754": 4.97,
+  "9756": 9.6,
+  "9758": 19.37,
+  "9997": 17.05,
+  "ATL": 7.38,
+  "BAL": 7.75,
+  "BUF": 6.18,
+  "CAR": 7.86,
+  "CHI": 12.42,
+  "CIN": 5.62,
+  "CLE": 8.27,
+  "DEN": 7.91,
+  "DET": 6.73,
+  "GB": 6.0,
+  "HOU": 6.6,
+  "IND": 6.2,
+  "JAX": 8.27,
+  "KC": 5.99,
+  "LAC": 5.82,
+  "LAR": 5.53,
+  "LV": 7.87,
+  "MIA": 2.77,
+  "MIN": 8.41,
+  "NE": 5.64,
+  "NO": 5.78,
+  "NYG": 5.37,
+  "NYJ": 5.99,
+  "PHI": 7.76,
+  "PIT": 5.21,
+  "SEA": 8.48,
+  "SF": 7.71,
+  "TB": 6.4,
+  "TEN": 3.41,
+  "WAS": 5.77
+ },
+ "pulled_at": "2026-12-08T09:53:21.833529+00:00",
+ "scoring": "pts_ppr",
+ "week": 14
+}

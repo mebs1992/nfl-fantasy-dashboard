@@ -7609,5 +7609,24 @@
   "transaction_id": "1435518860047446016",
   "type": "free_agent",
   "waiver_budget": []
+ },
+ {
+  "adds": {
+   "9757": 1
+  },
+  "created": 1796680233650,
+  "draft_picks": [],
+  "drops": {
+   "8121": 1
+  },
+  "leg": 13,
+  "roster_ids": [
+   1
+  ],
+  "settings": null,
+  "status_updated": 1796680233650,
+  "transaction_id": "1435784600507912192",
+  "type": "free_agent",
+  "waiver_budget": []
  }
 ]
