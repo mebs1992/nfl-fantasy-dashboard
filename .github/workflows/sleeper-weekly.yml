@@ -24,6 +24,7 @@ on:
       - "sleeper/*.py"
       - "sleeper/config.json"
       - "sleeper/franchise_map.csv"
+      - "sleeper/trigger.txt"
       - "sleeper/site/**"
       - ".github/workflows/sleeper-weekly.yml"
 

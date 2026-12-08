@@ -1,0 +1,3 @@
+Writing a new time here starts the "Sleeper weekly pull" job straight away.
+Used by the Tuesday 4:43pm (Sydney) scheduled task, because GitHub runs its own schedule hours late.
+Last trigger: 2026-12-08T09:54Z
