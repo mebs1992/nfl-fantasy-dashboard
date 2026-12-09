@@ -372,7 +372,7 @@
    "p_nick_11581": "Snaps Increasing",
    "p_nick_11834": "Polynesian",
    "p_nick_12483": "Dropped shortly",
-   "p_nick_12517": "Actually Good Again",
+   "p_nick_12517": "Could be good wk 16",
    "p_nick_12545": "Shough Fough",
    "p_nick_12718": "Mumpfield & Sons",
    "p_nick_13279": "The Nell!",
@@ -385,7 +385,8 @@
    "p_nick_5967": "Tony P in DC",
    "p_nick_6790": "Taylors Brother",
    "p_nick_6794": "Jettas",
-   "p_nick_6803": "Could be good wk17",
+   "p_nick_6803": "Could be good wk15",
+   "p_nick_6804": "Hate rostering him",
    "p_nick_7525": "Slim Reaper",
    "p_nick_7547": "ARSB",
    "p_nick_7567": "Kenneth",
@@ -573,7 +574,6 @@
   "owner_id": "865760245614526464",
   "player_map": null,
   "players": [
-   "11557",
    "12495",
    "13279",
    "13317",
@@ -604,7 +604,7 @@
    "wins": 5
   },
   "starters": [
-   "11557",
+   "4046",
    "12495",
    "6790",
    "2449",
