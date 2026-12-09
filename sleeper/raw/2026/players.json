@@ -623,6 +623,14 @@
   "pos": "WR",
   "team": "CHI"
  },
+ "12520": {
+  "fpos": [
+   "WR"
+  ],
+  "name": "Xavier Restrepo",
+  "pos": "WR",
+  "team": "TEN"
+ },
  "12522": {
   "fpos": [
    "QB"
@@ -775,6 +783,14 @@
   "name": "Dohnte Meyers",
   "pos": "WR",
   "team": "CIN"
+ },
+ "13269": {
+  "fpos": [
+   "QB"
+  ],
+  "name": "Fernando Mendoza",
+  "pos": "QB",
+  "team": "LV"
  },
  "13274": {
   "fpos": [
@@ -1158,7 +1174,7 @@
   ],
   "name": "Joe Mixon",
   "pos": "RB",
-  "team": null
+  "team": "SEA"
  },
  "4034": {
   "fpos": [
