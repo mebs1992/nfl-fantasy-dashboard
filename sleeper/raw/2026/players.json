@@ -351,6 +351,14 @@
   "pos": "RB",
   "team": "NYG"
  },
+ "1166": {
+  "fpos": [
+   "QB"
+  ],
+  "name": "Kirk Cousins",
+  "pos": "QB",
+  "team": "MIN"
+ },
  "11729": {
   "fpos": [
    "RB"
@@ -1016,6 +1024,14 @@
   "pos": "RB",
   "team": "IND"
  },
+ "13670": {
+  "fpos": [
+   "WR"
+  ],
+  "name": "Harrison Wallace III",
+  "pos": "WR",
+  "team": "ARI"
+ },
  "1466": {
   "fpos": [
    "TE"
@@ -1175,6 +1191,14 @@
   "name": "Joe Mixon",
   "pos": "RB",
   "team": "SEA"
+ },
+ "4033": {
+  "fpos": [
+   "TE"
+  ],
+  "name": "David Njoku",
+  "pos": "TE",
+  "team": "LAC"
  },
  "4034": {
   "fpos": [
