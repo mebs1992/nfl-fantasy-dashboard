@@ -8051,5 +8051,39 @@
   "transaction_id": "1437950041170911232",
   "type": "free_agent",
   "waiver_budget": []
+ },
+ {
+  "adds": null,
+  "created": 1797365603939,
+  "draft_picks": [],
+  "drops": {
+   "5859": 2
+  },
+  "leg": 14,
+  "roster_ids": [
+   2
+  ],
+  "settings": null,
+  "status_updated": 1797365603939,
+  "transaction_id": "1438659251852562432",
+  "type": "free_agent",
+  "waiver_budget": []
+ },
+ {
+  "adds": null,
+  "created": 1797371187441,
+  "draft_picks": [],
+  "drops": {
+   "13286": 4
+  },
+  "leg": 14,
+  "roster_ids": [
+   4
+  ],
+  "settings": null,
+  "status_updated": 1797371187441,
+  "transaction_id": "1438682670757322752",
+  "type": "free_agent",
+  "waiver_budget": []
  }
 ]
