@@ -768,6 +768,14 @@
   "pos": "WR",
   "team": "LAR"
  },
+ "12787": {
+  "fpos": [
+   "RB"
+  ],
+  "name": "Josh Williams",
+  "pos": "RB",
+  "team": "TB"
+ },
  "13075": {
   "fpos": [
    "WR"
@@ -2199,6 +2207,14 @@
   "name": "Kayshon Boutte",
   "pos": "WR",
   "team": "HOU"
+ },
+ "9506": {
+  "fpos": [
+   "RB"
+  ],
+  "name": "Sean Tucker",
+  "pos": "RB",
+  "team": "TB"
  },
  "9508": {
   "fpos": [
