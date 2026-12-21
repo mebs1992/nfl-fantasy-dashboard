@@ -784,6 +784,14 @@
   "pos": "WR",
   "team": "MIN"
  },
+ "13121": {
+  "fpos": [
+   "TE"
+  ],
+  "name": "Ben Yurosek",
+  "pos": "TE",
+  "team": "MIN"
+ },
  "13150": {
   "fpos": [
    "WR"
@@ -1784,6 +1792,14 @@
   "pos": "RB",
   "team": "NE"
  },
+ "7694": {
+  "fpos": [
+   "TE"
+  ],
+  "name": "Tommy Tremble",
+  "pos": "TE",
+  "team": "CAR"
+ },
  "7812": {
   "fpos": [
    "WR"
@@ -1822,7 +1838,7 @@
   ],
   "name": "Pierre Strong Jr.",
   "pos": "RB",
-  "team": "GB"
+  "team": "PIT"
  },
  "8119": {
   "fpos": [
