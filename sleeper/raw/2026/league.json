@@ -1,6 +1,6 @@
 {
  "avatar": "380e78a3fbad1331c0a8545475c37624",
- "bracket_id": null,
+ "bracket_id": 1441348120511266816,
  "bracket_overrides_id": null,
  "company_id": null,
  "draft_id": "1368153980219187200",
@@ -16,7 +16,7 @@
  "last_pinned_message_id": null,
  "last_read_id": null,
  "league_id": "1368153978935730176",
- "loser_bracket_id": null,
+ "loser_bracket_id": 1441348120515461120,
  "loser_bracket_overrides_id": null,
  "metadata": {
   "auto_continue": "on",
@@ -246,6 +246,6 @@
  },
  "shard": 238,
  "sport": "nfl",
- "status": "in_season",
+ "status": "post_season",
  "total_rosters": 12
 }
