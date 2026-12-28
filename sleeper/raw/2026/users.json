@@ -34,7 +34,7 @@
   "avatar": "14ac2416c59c3052a045de2f2a37e1b3",
   "display_name": "MebsMilish",
   "is_bot": false,
-  "is_owner": true,
+  "is_owner": false,
   "league_id": "1368153978935730176",
   "metadata": {
    "allow_pn": "on",
