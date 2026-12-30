@@ -57,7 +57,7 @@
  },
  {
   "custom_points": null,
-  "matchup_id": null,
+  "matchup_id": 2,
   "players": [
    "12491",
    "12492",
@@ -171,7 +171,7 @@
  },
  {
   "custom_points": null,
-  "matchup_id": null,
+  "matchup_id": 3,
   "players": [
    "10213",
    "11435",
@@ -229,7 +229,7 @@
  },
  {
   "custom_points": null,
-  "matchup_id": null,
+  "matchup_id": 1,
   "players": [
    "11560",
    "11655",
@@ -285,7 +285,7 @@
  },
  {
   "custom_points": null,
-  "matchup_id": null,
+  "matchup_id": 3,
   "players": [
    "10859",
    "11583",
@@ -341,7 +341,7 @@
  },
  {
   "custom_points": null,
-  "matchup_id": null,
+  "matchup_id": 2,
   "players": [
    "11628",
    "12517",
@@ -381,7 +381,7 @@
    "6794",
    "7547",
    "8131",
-   "11628",
+   "12517",
    "13281"
   ],
   "starters_points": [
@@ -397,7 +397,7 @@
  },
  {
   "custom_points": null,
-  "matchup_id": null,
+  "matchup_id": 4,
   "players": [
    "11564",
    "11646",
@@ -455,7 +455,7 @@
  },
  {
   "custom_points": null,
-  "matchup_id": null,
+  "matchup_id": 1,
   "players": [
    "11566",
    "12490",
@@ -511,7 +511,7 @@
  },
  {
   "custom_points": null,
-  "matchup_id": null,
+  "matchup_id": 4,
   "players": [
    "12495",
    "13279",
